@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+
+history.db
+report.xlsx
+
+static/uploads/*
+static/results/*
+
+runs/
+
+result.jpg
+ship.jpg
+yolov8n.pt
+.DS_Store

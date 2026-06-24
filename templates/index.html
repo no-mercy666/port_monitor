@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Мониторинг судов в порту</title>
+</head>
+
+<body>
+
+<h1>Мониторинг судов в порту</h1>
+
+<form action="/process" method="post" enctype="multipart/form-data">
+
+    <input type="file" name="image" required>
+
+    <button type="submit">
+        Анализировать
+    </button>
+
+<a href="/export">Скачать Excel-отчёт</a>
+
+</form>
+
+{% if ships_count %}
+
+<h2>Результат анализа</h2>
+
+<p>Количество судов: {{ ships_count }}</p>
+
+<p>Время обработки: {{ process_time }} сек.</p>
+
+<img src="{{ result_image }}" width="900">
+
+{% endif %}
+
+</body>
+</html>
